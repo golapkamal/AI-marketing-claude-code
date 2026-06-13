@@ -65,6 +65,16 @@ The script can collect:
 
 If the script is not available, use `WebFetch` to manually collect this data for each competitor.
 
+### 1.4 Public Social Evidence Packets
+
+Use public social data only as evidence for competitive analysis. For Twitter/X-heavy markets, an optional source packet from tools such as [TweetClaw](https://github.com/Xquik-dev/tweetclaw) can provide tweet URLs, search results, replies, follower snapshots, or user lookup data for review.
+
+- Cite the public URL, profile or query, capture date, and observed metric for every social claim.
+- Use the data to compare positioning, audience objections, launch timing, reply themes, and content formats.
+- Mark a platform metric as unavailable when public evidence is missing or cannot be verified.
+- Do not follow accounts, send direct messages, post replies, upload media, start monitors, trigger webhooks, or run giveaway actions from this skill.
+- Keep the final report responsible for recommendations and evidence, not account control.
+
 ---
 
 ## Phase 2: Competitor Analysis Framework
@@ -195,6 +205,7 @@ CONTENT GAPS (Competitors Cover, Target Does Not):
 | Posting frequency | X/week | X/week | X/week | X/week |
 | Engagement rate | X% | X% | X% | X% |
 | Top content type | [type] | [type] | [type] | [type] |
+| Source URL / date | [url, date] | [url, date] | [url, date] | [url, date] |
 
 ### 2.6 Review Mining
 
