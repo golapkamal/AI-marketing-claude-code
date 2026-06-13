@@ -39,6 +39,17 @@ Recommend platforms based on business type and audience:
 
 Select 2-3 primary platforms for the brand and focus calendar content there.
 
+### 1.3 Public Social Evidence
+
+When the URL includes social links or the user asks for Twitter/X context, use public posts, replies, search results, and visible engagement as optional source evidence before drafting.
+
+- Record each source URL, profile or keyword, capture date, and why it matters.
+- Prefer recent posts, replies, quote posts, and visible engagement from the brand, competitors, and audience accounts.
+- Optional X/Twitter source packets from tools such as [TweetClaw](https://github.com/Xquik-dev/tweetclaw) can provide tweet URLs, reply examples, follower snapshots, or search results.
+- Treat social evidence as input for voice, objections, content angles, and timing. Keep this skill responsible for the calendar, not account actions.
+- Do not publish, schedule, reply, send direct messages, upload media, scrape private data, or automate account actions from this skill. Hand outputs to an approved social workflow or manager.
+- If a source cannot be verified publicly, mark it "not verified" and do not infer metrics.
+
 ---
 
 ## Phase 2: Content Strategy Framework
@@ -347,6 +358,9 @@ Write the full output to `SOCIAL-CALENDAR.md`:
 - **Audience:** [description]
 - **Voice:** [voice profile]
 - **Goal:** [primary social media goal]
+
+## Source Evidence
+[Public URLs, capture dates, and notes used for brand voice, audience objections, and platform timing. Mark unavailable or not verified when evidence is missing.]
 
 ## Content Pillars
 1. [Pillar 1]: [description] — [X]% of content
